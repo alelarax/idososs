@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal da Melhor Idade - Acessibilidade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu de Atalhos de Acessibilidade -->
+  <nav class="barra-acessibilidade" aria-label="Controled de Acessibilidade">
+    <ul class="lista-controles">
+      <li><button id="btn-aumentar" aria-label="Aumentar o tamanho do texto">A +</button></li>
+      <li><button id="btn-diminuir" aria-label="Diminuir o tamanho do texto">A -</button></li>
+      <li><button id="btn-contraste" aria-label="Alternar alto contraste">Alto Contraste</button></li>
+    </ul>
+  </nav>
+
+  <!-- Cabeçalho Principal -->
+  <header class="cabecalho">
+    <h1>Portal da Melhor Idade</h1>
+    <p class="subtitulo">Informações simples e acessíveis para o seu dia a dia.</p>
+  </header>
+
+  <!-- Navegação Principal -->
+  <nav class="menu-principal" aria-label="Navegação Principal">
+    <ul>
+      <li><a href="#noticias">Notícias</a></li>
+      <li><a href="#saude">Dicas de Saúde</a></li>
+      <li><a href="#contato">Fale Conosco</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main>
+    <section id="noticias" class="secao">
+      <h2>Notícias Recentes</h2>
+      <article class="cartao">
+        <h3>Atividades Físicas para a Terceira Idade</h3>
+        <p>Praticar caminhadas leves e alongamentos diariamente ajuda a manter a disposição, fortalece as articulações e melhora o equilíbrio.</p>
+        <button class="btn-acao">Ler artigo completo</button>
+      </article>
+    </section>
+
+    <section id="saude" class="secao">
+      <h2>Dicas de Saúde</h2>
+      <article class="cartao">
+        <h3>A Importância de Beber Água</h3>
+        <p>Com o passar dos anos, a sensação de sede diminui. Beba água ao longo de todo o dia para manter o corpo bem hidratado.</p>
+        <button class="btn-acao">Ver mais dicas</button>
+      </article>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>Portal Acessível &copy; 2026 — Desenvolvido com foco no leitor.</p>
+  </footer>
+
+</body>
+</html>
